@@ -5,6 +5,8 @@ A C# Roslyn source generator that copies public properties from a model class in
 [![NuGet](https://img.shields.io/nuget/v/Gener8)](https://www.nuget.org/packages/Gener8)
 [![CI](https://github.com/hamidmayeli/from-model/actions/workflows/ci.yml/badge.svg)](https://github.com/hamidmayeli/from-model/actions/workflows/ci.yml)
 
+[![Watch a one-minute video tour of gener8](https://gitdiagram.com/video-badge.svg)](https://gitdiagram.com/hamidmayeli/gener8/video)
+
 ## Installation
 
 ```
